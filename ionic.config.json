@@ -1,0 +1,7 @@
+{
+  "name": "Famosa",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}

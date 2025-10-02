@@ -1,0 +1,24 @@
+{
+    "are_you_21": "Are you 21 years of age or older?",
+    "footer_text": "Imported by Central Beer Import & Export, Inc., Miami, Florida. For people over 21 years old. Drink responsibly",
+    "sorry": "Sorry",
+    "age_check_question": "Are you 21 years old or older?",
+    "yes": "Yes",
+    "no": "No",
+    "older_21_years": "This application is only for people over 21 years old.",
+    "back": "Return to",
+    "age": "Age",
+    "store_locator": "Store locator",
+    "search_locator": "Search for locations",
+    "find_store": "Find stores near me",
+    "search_for_location": "Search by location",
+    "search": "Search",
+    "geolocation_permission": "Geolocation permission blocked",
+    "error_location": "An error occurred while trying to access your location.",
+    "address": "Address",
+    "class_trade": "Trade class",
+    "chain": "Chain",
+    "distance": "Distance",
+    "go_there": "Go there"
+  }
+  
